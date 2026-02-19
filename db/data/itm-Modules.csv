@@ -1,0 +1,196 @@
+ID,code2,category_ID,name,textShort,text,tags,price,lessons,tasks,files,difficulty_code,length,xp,status_code
+5,,5,A1: Writing, Reading and Debugging Basic ABAP Code,,,,0.00,38,11,53,2,374,0,50
+7,,6,SAP Overview,SAP Overview,SAP for beginners,SAP S/4HANA Overview,0.00,0,0,0,1,0,0,50
+8,,6,GTY Test Module,GTY Test Module, GTY Test Module,Test, Test1, Test2,0.00,0,0,0,5,0,0,-1
+11,,14,A0: SAP Overview,,,,0.00,0,0,0,5,0,0,50
+13,,15,Introduction,,Software: SAP Business One 10.0\n\nCourse Content\nThese topics give you a basic understanding of the concepts and elements in SAP Business One.  You will learn how to log in and navigate, design your own cockpit, find and use master data, and create documents.,,0.00,0,0,0,3,0,0,50
+14,,15,Logistics - Purchasing,,,,0.00,0,0,0,0,0,0,50z
+15,,15,Logistics - Sales,,Module Content In these topics, you will learn how to perform steps in the sales process from pre-sales through cash. You will learn how to set up customer records and how to streamline and automate your sales process.,,0.00,0,0,0,0,0,0,50
+16,,15,Logistics - Items & Inventory,,SAP Business One - Items & Inventory\n\nModule Content In these topics, you will learn how to set up item master data,  item groups, and units of measure, define the inventory valuation of goods and serial and batch management.  You will learn how to set up warehouses and manage warehouse functions.,,0.00,0,0,0,0,0,0,50
+17,,15,Logistics - Pricing,,SAP Business One - Pricing\n\nModule Content\n\nThese topics introduce you to the concepts for pricing in SAP Business One. You will learn how to create and manage pricelists. You will see how you can use various types of discounts and special prices to meet pricing requirements.,,0.00,0,0,0,0,0,0,50
+18,,15,Logistics - Production & MRP,,,,0.00,0,0,0,0,0,0,50
+19,,15,Accounting,,,,0.00,0,0,0,0,0,0,50
+20,ABAP-B1,5,B1 - Programming Essentials,,,forms, function modules, subroutines, number ranges, screens, dynpro, modularization,0.00,8,3,10,0,71,0,50
+24,,16,A1 Introduction in SAP Workflow			,Introduction to SAP Workflow,,,0.00,0,0,0,0,0,0,1
+25,,16,A1 Introduction in SAP Workflow			,Introduction to SAP Workflow,,,0.00,0,0,0,0,0,0,50
+26,,16,A2   SAP Workflow Basics,A2   SAP Workflow Basics,,,0.00,0,0,0,0,0,0,1
+27,,16,A2  SAP Workflow Basics,A2  SAP Workflow Basics,,,0.00,0,0,0,0,0,0,50
+28,,16,B1 Deep dive into Workflow,Deep dive into Workflow,,,0.00,0,0,0,0,0,0,50
+29,,16,B2  Support and maintanence,Support and maintanence,,,0.00,0,0,0,0,0,0,50
+30,,16,C1    Workflow Administration			,Workflow Administration			,,,0.00,0,0,0,0,0,0,50
+31,,17,A1 Introduction in SAP DMS,Introduction in SAP DMS,,,0.00,0,0,0,0,0,0,50
+32,,17,A2 DMS Cusomizing ,DMS Cusomizing ,,,0.00,0,0,0,0,0,0,50
+33,,17,B1 DMS system customizing ,DMS system customizing ,,,0.00,0,0,0,0,0,0,50
+34,,17,B2  Enhancement options  ,B2  Enhancement options  ,,,0.00,0,0,0,0,0,0,50
+35,,17,C1  Content server  ,Content server  ,,,0.00,0,0,0,0,0,0,50
+36,,5,A0 - An Introduction to SAP,A0 - An Introduction to SAP,A0 - An Introduction to SAP,,0.00,0,0,0,0,0,0,1
+37,,5,A0 - An Introduction to SAP,A0 - An Introduction to SAP,A0 - An Introduction to SAP,,0.00,0,0,0,0,0,0,1
+38,,5,A0 - An Introduction to SAP,A0 - An Introduction to SAP,A0 - An Introduction to SAP,,0.00,3,0,5,0,37,0,50
+39,ABAP-A1-WO/EX,5,A1 - First Steps in ABAP - WO/Ex,A1 - First Steps in ABAP,A1 - First Steps in ABAP,,0.00,4,0,6,0,41,0,50
+40,,5,A0 - An Introduction to SAP ,A0 - An Introduction to SAP,A0 - An Introduction to SAP,,0.00,3,0,3,0,28,0,50
+41,ABAP-A1,5,A1 - First Steps in ABAP ,A1 - First Steps in ABAP,A1 - First Steps in ABAP,,0.00,7,1,13,0,52,0,50
+42,,5,Questions,Questions,Questions,,0.00,0,15,0,0,0,0,50
+43,ABAP-A2,5,A2 - Basics of ABAP ,,,,0.00,19,6,19,0,228,0,50
+44,,5,Tse Test Module DO NOT USE,,,,0.00,15,2,16,0,172,0,50
+45,ABAP-A3,5,A3 - Working with the Database ,,,,0.00,19,5,19,0,135,0,50
+46,,5,test,test,test,,0.00,4,2,4,0,20,0,5
+47,ABAP-B1,5,ABAP Programming Essentials,,,,0.00,12,8,12,0,101,0,50
+48,,30,A1 Intro to SAP, ERP and S/4HANA,QM A1 Intro to SAP, ERP and S/4HANA,,,0.00,1,0,1,0,5,0,-1
+49,,30,Entry test QM ,Entry questionnaire for QM Module,,,0.00,0,2,0,0,0,0,-1
+50,SAP-A1-BG,27,Introduction to SAP, ERP and S/4HANA,Introduction to SAP, ERP and S/4HANA,PresentationsVideo lessons,,0.00,4,0,4,0,46,0,50
+51,,29,Entry test - Introduction to SD,Entry test - Introduction to Sales and Distribution (SD),,,0.00,0,1,0,0,0,0,-1
+52,SAP-A0-EN,27,Test - Introduction to SAP,Entry Test - SAP, SAP ERP and S/4HANA,,,0.00,0,1,0,0,0,0,50
+53,,30,QM-A0 Entry Test (QM),Entry Test - Quality Management,,,0.00,0,0,0,0,0,0,-1
+54,QM-A0-EN,30,Test - SAP Quality Management,Entry Test - Quality Management,,,0.00,0,1,0,0,0,0,50
+55,SD-A0-EN,29,Test - SAP Sales and Distribution,Entry Test - Sales and Distribution,,,0.00,0,1,0,0,0,0,50
+56,MM-A0-EN,28,Test - SAP Materials Management,Entry Test - Materials Management,,,0.00,0,1,0,0,0,0,50
+57,PM-A0-EN,31,Test - SAP Plant  Maintenance,Entry Test - Plant Maintenance,,,0.00,0,1,0,0,0,0,50
+58,PP-A0-EN,35,Test - SAP Production Planning,Entry Test - Production Planning,,,0.00,0,1,0,0,0,0,50
+59,QM-A1-BG,30,Introduction to Quality Management,,,,0.00,2,0,2,0,7,0,50
+60,QM-B2-BG,30,Master Data in Quality Management,,,,0.00,17,6,17,0,134,0,50
+61,QM-B1-BG,30,Main Processes in Quality Management,,,,0.00,3,0,3,0,27,0,50
+62,QM-B3-BG,30,Master Data in Main Processes (QМ),,,,0.00,0,0,0,0,0,0,50
+63,SD-A1-BG,29,Introduction to Sales and Distribution (SD),,,,0.00,2,0,2,0,22,0,50
+64,SD-B1-BG,29,Master Data in SD,,,,0.00,2,2,2,0,31,0,50
+65,SD-B2,29,Business Process in SD,,,,0.00,2,1,2,0,15,0,-1
+66,SD-B3-BG,29,Sales orders ,,,,0.00,1,0,1,0,14,0,50
+67,SD-B4-BG,29,Shipping in SD,,,,0.00,3,1,3,0,22,0,50
+68,SD-B5-BG,29,Billing in SD,,,,0.00,0,1,0,0,0,0,50
+69,SD-B6-BG,29,Order Types for customer complaints in SD,,,,0.00,0,0,0,0,0,0,50
+70,SD-B7-BG,29,Pricing in SD,,,,0.00,0,0,0,0,0,0,50
+71,SD-B8-BG,29,Reports in SD,,,,0.00,0,0,0,0,0,0,50
+72,PM-A1-BG,31,Introduction To Plant Maintenance,,,,0.00,3,0,3,0,21,0,50
+73,PM-B1-BG,31,Master Data in PM,,,,0.00,5,0,5,0,66,0,50
+74,PP-A1-BG,35,Introduction to Production Planning,,,,0.00,1,0,1,0,4,0,50
+75,PP-B1-BG,35,Master Data in PP,,,,0.00,5,2,5,0,33,0,50
+76,PP-B2-BG,35,Production Planning Execution,,,,0.00,3,0,3,0,14,0,50
+77,MM-A1-BG,28,Introduction to Materials Management,,,,0.00,2,0,2,0,4,0,50
+78,MM-B1-BG,28,Master Data in MM,,,,0.00,10,2,10,0,239,0,50
+79,PM-B2-BG,31,Types of Maintenance ,,,,0.00,0,0,0,0,0,0,50
+80,PM-B3-BG,31,Document types in PM,,,,0.00,3,0,3,0,40,0,50
+81,FI-A1-EN,33,Introduction to FI,,,,0.00,3,0,3,0,48,0,50
+82,MM-B2-BG,28,Documents In Purchase To Pay ,,,,0.00,3,1,3,0,85,0,50
+83,MM-B3-BG,28,Purchase to Pay Process,,,,0.00,1,0,1,0,14,0,50
+84,INV-А1,36,Основите,,,,0.00,19,0,0,0,295,0,50
+85,SD-B2-BG,29,Business Process in SD,,,,0.00,4,2,4,0,27,0,50
+86,INV-A0,36,Информация за курса,,,,0.00,4,0,0,0,19,0,50
+87,FI-A0-EN,33,Test - SAP Financial Accounting,,,,0.00,0,1,0,0,0,0,50
+88,FI-B1-EN,33,FI General Ledger (G/L),,,,0.00,8,4,8,0,82,0,50
+89,FI-B2-EN,33,Аsset Accounting ,,,,0.00,6,3,6,0,93,0,50
+90,FI-B3-EN,33,Real Estate Management,,,,0.00,0,0,0,0,0,0,50
+91,FI-B4-EN,33,Accounts Receivable,,,,0.00,6,3,6,0,46,0,50
+92,FI-B5-EN,33,Accounts Payable,,,,0.00,7,6,7,0,53,0,50
+93,FI-B6-EN,33,Banking and Cash Management,,,,0.00,2,0,2,0,17,0,50
+94,FI-B7-EN,33,Credit and Collections Management,,,,0.00,2,0,2,0,13,0,50
+95,FI-B8-EN,33,Accounting and Financial Close,,,,0.00,10,0,10,0,57,0,50
+96,MM-A1-EN,28,Introduction to Materials Management,,,,0.00,2,0,2,0,5,0,50
+97,MM-B1-EN,28,Master Data in MM,,,,0.00,10,5,10,0,205,0,50
+98,SAP-A1-EN,27,Introduction to SAP, SAP ERP and S/4HANA,,,,0.00,4,0,4,0,38,0,50
+99,SD-A1-EN,29,Introduction to Sales and Distribution (SD),,,,0.00,2,0,2,0,19,0,50
+100,SD-B1-EN,29,Master Data in SD,,,,0.00,3,3,3,0,44,0,50
+101,SD-B2-EN,29,Business Process,,,,0.00,4,3,4,0,24,0,50
+102,SD-B3-EN,29,Sales Orders ,,,,0.00,2,1,2,0,21,0,50
+103,SD-B4-EN,29,Shipping,,,,0.00,3,1,3,0,25,0,50
+104,SD-B5-EN,29,Billing in SD,,,,0.00,3,3,3,0,74,0,50
+105,SD-B6-EN,29,Order Types for Customer Complaints in SD,,,,0.00,3,3,3,0,36,0,50
+106,SD-B7-EN,29,Pricing in SD,,,,0.00,1,1,1,0,22,0,50
+107,SD-B8-EN,29,Reports in SD,,,,0.00,1,1,1,0,32,0,50
+108,SD-C1-EN,29,Basic Customizing,,,,0.00,2,1,2,0,22,0,50
+109,SD-C2-EN,29,Create and Assign Organizational Units,,,,0.00,1,1,1,0,23,0,50
+110,SD-C3-EN,29,Pricing in SD - Customizing,,,,0.00,2,1,2,0,35,0,50
+111,SD-C4-EN,29,Copy Controls,,,,0.00,3,3,4,0,36,0,50
+112,SD-C5-EN,29,Output Types,,,,0.00,2,1,2,0,31,0,50
+113,PP-A1-EN,35,Introduction to Production Planning,,,,0.00,1,0,1,0,5,0,50
+114,PP-B1-EN,35,Master Data in PP,,,,0.00,5,5,5,0,43,0,50
+115,PP-B2-EN,35,Production Planning Execution,,,,0.00,6,1,6,0,30,0,50
+116,PP-C1-EN,35,Basic Data for Manufacturing and Product Management,,,,0.00,7,4,8,0,79,0,50
+117,PP-C2-EN,35,Production Planning Execution in Customizing,,,,0.00,1,1,1,0,25,0,50
+118,PP-C3-EN,35,Production Planning Material Requirement Planning,,,,0.00,0,0,0,0,0,0,-1
+119,PM-B1-EN,31,Master Data in PM,,,,0.00,7,7,6,0,67,0,50
+120,MM-B2-EN,28,Documents in Purchase to Pay ,,,,0.00,5,3,5,0,113,0,50
+121,PM-A1-EN,31,Introduction to Plant Maintenance,,,,0.00,3,0,3,0,17,0,50
+122,MD-A0-EN,37,Test - SAP Master Data (MD),,,,0.00,1,1,6,0,20,0,50
+123,MM-B3-EN,28,Purchase to Pay Process,,,,0.00,14,9,14,0,198,0,50
+124,SD-B9-EN,29,Credit Limits,,,,0.00,1,1,1,0,33,0,50
+125,MD-A0-EN,37,Master Data Dependencies ,,,,0.00,1,0,6,0,20,0,50
+126,MM-C1-EN,28,Basic Customizing in MM,,,,0.00,10,6,11,0,107,0,50
+127,MM-C1-EN-0,28,ММ Basic Customizing ,,,,0.00,8,3,9,0,78,0,50
+128,FI-C1-EN,33, Core FI Configuration ,,,,0.00,2,1,2,0,37,0,50
+129,FI-C2-EN,33,FI Global Settings			,,,,0.00,4,3,4,0,76,0,50
+130,FI-C3-EN,33,General Ledger Accounting (FI-GL),,,,0.00,3,2,3,0,58,0,50
+131,FI-C4-EN,33,Account Payables (FI-AP)			,,,,0.00,2,2,2,0,51,0,50
+132,FI-C5-EN,33,Account Receivables (FI-AR)			,,,,0.00,4,3,3,0,82,0,50
+133,FI-C6-EN,33,Banking			,,,,0.00,4,2,4,0,90,0,50
+134,FI-C7-EN,33,Asset Accounting Configuration			,,,,0.00,3,2,3,0,65,0,50
+135,FI-C8-EN,33,Taxation		,,,,0.00,2,1,2,0,46,0,50
+136,CO-C1-EN,34,General Controlling Configuration,,,,0.00,3,1,3,0,47,0,50
+137,CO-C2-EN,34,Cost Element Accounting,,,,0.00,1,1,1,0,18,0,50
+138,CO-C3-EN,34,Cost Center Accounting,,,,0.00,4,1,4,0,71,0,50
+139,CO-C4-EN,34,Internal Orders,,,,0.00,3,1,3,0,95,0,50
+140,SAP-A1-5-EN,27,SAP GUI ,,,,0.00,2,0,2,0,14,0,50
+141,CO-C5-EN,34,Profit Center Accounting,,,,0.00,3,1,3,0,78,0,50
+142,CO-C6-EN,34,Product Cost Controlling,,,,0.00,3,1,3,0,87,0,50
+143,CO-C7-EN,34,Predictive Accounting,,,,0.00,3,1,3,0,54,0,50
+144,CO-C8-EN,34,Profitability Analysis,,,,0.00,3,0,3,0,77,0,50
+145,PP-B2-EN-1,35,Production Planning execution Basics,,,,0.00,2,0,2,0,12,0,50
+146,SD2-A1-EN,29,Basic Order to Cash Processes ,,,,0.00,4,0,4,0,47,0,50
+147,SD2-B1-EN,29,Sales Documents,,,,0.00,4,1,4,0,47,0,50
+148,SD2-B2-EN,29,Shipping Process ,,,,0.00,3,1,3,0,25,0,50
+149,SD2-B3-EN,29,Billing Process,,,,0.00,3,4,3,0,38,0,50
+150,SD2-B4-EN,29,Sales Document - Extended,,,,0.00,4,4,4,0,35,0,50
+151,SD2-B5-EN,29,Advanced Sales Processes,,,,0.00,2,2,2,0,32,0,50
+152,SD2-B6-EN,29,Master Data in SD,,,,0.00,4,4,4,0,69,0,50
+153,SD2-B7-EN,29,Credit Limits and Sales Reports,,,,0.00,2,2,2,0,58,0,50
+154,SD2-B8-EN,29,Consignment Processing,,,,0.00,1,3,1,0,40,0,50
+155,SD2-C1-EN,29,Enterprise Structure and Document Types,,,,0.00,3,2,3,0,45,0,50
+156,SD2-C2-EN,29,Pricing in SD,,,,0.00,2,1,2,0,35,0,50
+157,SD2-C3-EN,29,Copy Controls,,,,0.00,3,3,4,0,36,0,50
+158,SD2-C4-EN,29,Output Types and Print Forms,,,,0.00,2,3,2,0,31,0,50
+159,MM2-A1-EN,28,Introduction to Materials Management,,,,0.00,2,0,2,0,5,0,50
+160,MM2-B1-EN,28,Master Data in MM,,,,0.00,7,3,7,0,145,0,50
+161,MM2-B2-EN,28,Documents in Purchase to Pay,,,,0.00,8,6,8,0,173,0,50
+162,MM2-B3-EN,28,Purchase to Pay Process,,,,0.00,7,5,7,0,79,0,50
+163,MM2-B4-EN,28,Purchase to Pay Process - Extended,,,,0.00,7,4,7,0,119,0,50
+164,MM2-C1-EN,28,Basic Customizing in MM,,,,0.00,10,5,11,0,107,0,50
+165,FI2-A1-EN,33,Introduction to  SAP Financial Accounting,,,,0.00,3,0,3,0,33,0,50
+166,FI2-B1-EN,33,FI General Ledger (G/L),,,,0.00,9,5,9,0,81,0,50
+167,FI2-B2-EN,33,Accounts Receivable,,,,0.00,6,5,6,0,58,0,50
+168,FI2-B3-EN,33,Accounts Payable,,,,0.00,7,7,7,0,53,0,50
+169,FI2-B4-EN,33,Аsset Accounting 	,,,,0.00,6,3,6,0,93,0,50
+170,FI2-B5-EN,33,Banking and Cash Management,,,,0.00,2,1,2,0,17,0,50
+171,FI2-B6-EN,33,Month-end Closing,,,,0.00,6,2,6,0,37,0,50
+172,FI2-C1-EN,33, Core FI Configuration 			,,,,0.00,2,1,2,0,37,0,50
+173,FI2-C2-EN,33,FI Global Settings			,,,,0.00,4,3,4,0,76,0,50
+174,FI2-C3-EN,33,General Ledger Accounting (FI-GL),,,,0.00,3,3,3,0,58,0,50
+175,FI2-C4-EN,33,Accounts Payable (FI-AP),,,,0.00,2,2,2,0,51,0,50
+176,FI2-C5-EN,33,Accounts Receivable (FI-AR),,,,0.00,4,3,3,0,82,0,50
+177,FI2-C7-EN,33,Asset Accounting,,,,0.00,3,2,3,0,65,0,50
+178,FI2-C6-EN,33, Banking,,,,0.00,4,3,3,0,90,0,50
+179,FI2-C8-EN,33,Taxation,,,,0.00,2,2,2,0,46,0,50
+180,FI-A1,33,First Steps in SAP Financial Accounting,,,,0.00,12,4,12,0,114,0,50
+181,FI-B1,33,Accounts Receivable and Payable in SAP Financial Accounting,,,,0.00,13,11,13,0,111,0,50
+182,FI-B2,33,Аsset Accounting in SAP Financial Accounting,,,,0.00,14,5,14,0,147,0,50
+183,FI-C1,33,Basic Configuration in SAP Financial Accounting,,,,0.00,9,6,9,0,171,0,50
+184,FI-C2,33,Customizing of Accounts Payable and Receivable in SAP FI,,,,0.00,10,8,8,0,223,0,50
+185,FI-C3,33,Asset Accounting Configuration in SAP FI,,,,0.00,5,4,5,0,111,0,50
+186,EWM-A0,32,Test - SAP Extended Warehouse Management (EWM),,,,0.00,0,1,0,0,0,0,50
+187,MM-A1-ENS,27,Test Tanya,,,,0.00,0,1,0,0,0,0,50
+188,SAP MM-Servier,28,SAP Materials Management for End Users - Servier,,,,0.00,20,11,20,0,351,0,50
+189,SAP SD-Servier,29,SAP Sales and Distribution for End Users - Servier,,,,0.00,19,10,19,0,244,0,50
+190,SAP FI-Servier,33,SAP Financial Accounting for End Users - Servier,,,,0.00,0,0,0,0,0,0,-1
+191,SAP FI-Servier,33,SAP Financial Accounting for End Users - Servier,,,,0.00,21,12,21,0,225,0,50
+192,TheoryEx-SD Users,29,Exam - SAP SD for End Users,,,,0.00,0,1,0,0,0,0,50
+193,Exam -FI Users,33,Exam - SAP FI for Business Users,,,,0.00,0,1,0,0,0,0,50
+194,Test-FI,33,Test SAP FI,,,,0.00,0,1,0,0,0,0,50
+195,PP-C3-EN,35,Production Planning Material Requirement Planning,,,,0.00,1,0,1,0,1,0,50
+196,SAP MM_Users Exam,28,SAP MM Users End-of-course Exam,,,,0.00,0,1,0,0,0,0,50
+197,MM3-A1-EN,28,1_Introduction to Materials Management,,,,0.00,2,0,2,0,5,0,50
+198,MM3-B1-EN,28,1_Master Data in MM,,,,0.00,7,3,7,0,145,0,50
+199,MM3-B2-EN,28,1_Documents in Purchase to Pay,,,,0.00,8,6,8,0,173,0,50
+200,MM3-B3-EN,28,1_Purchase to Pay Process,,,,0.00,7,5,7,0,79,0,50
+201,MM3-B4-EN,28,1_Purchase to Pay Process - Extended,,,,0.00,7,2,7,0,119,0,50
+202,FI3-B1-EN,33,FI General Ledger (G/L),,,,0.00,8,4,8,0,76,0,50
+203,Entry test FI'25,33,Entry Test  - Accounting (2025),,,,0.00,0,1,0,0,0,0,50
+204,Entry test MM'25,28,Entry Test  - MM Processes (2025),,,,0.00,0,1,0,0,0,0,50
+205,Entry test SD'25,29,Entry Test  - SD Processes (2025),,,,0.00,0,1,0,0,0,0,50
+206,Entry test PROG'25,5,Entry Test  - Programming (2025),,,,0.00,0,1,0,0,0,0,50

@@ -1,0 +1,577 @@
+ID,code,category_ID,name,textShort,text,tags,difficulty_code,xp,length,price,status_code
+20,,5,Overview of the Module (bg),,,ABAP,1,0,1,0.00,50
+21,ABAP-A1-2,5,Overview of ABAP Workbench ,,,,2,0,12,0.00,50
+22,,5,Writing our First Program,,,,1,0,13,0.00,50
+23,,5,Primitive Data Types,,,,3,0,10,0.00,50
+24,,5,Arithmetic Operations,,,,2,0,6,0.00,50
+25,,5,Creating Domains and Data Elements,,,,2,0,8,0.00,50
+26,,5,Basic Control Statements,,,,3,0,19,0.00,50
+27,,5,Operations with Strings,,,,3,0,10,0.00,50
+28,,5,Using Parameters to Get Input from a User,,Remember to reupload with new title,,2,0,13,0.00,50
+29,,5,Advanced Input,,,,3,0,15,0.00,50
+30,,6,What is SAP?,What is SAP?,,SAP S/4HANA Overview,1,0,20,0.00,-1
+31,,6,GTY Test Lesson,GTY Test Lesson,GTY Test Lesson,Test, Test1, Test2,3,0,54,0.00,50
+32,,0,,,,,0,0,0,0.00,-1
+33,,5,What is SAP?,,,,3,0,10,0.00,50
+34,,14,The Path from R/1 to S/4HANA,,,,3,0,6,0.00,50
+35,,5,Introduction to SAP ERP,,,,3,0,13,0.00,50
+36,,14,SAP ERP Modules,,,,3,0,6,0.00,50
+37,,5,Introduction to SAP S/4HANA,,,,3,0,14,0.00,50
+38,,5,Structure and Table Type,,,,3,0,21,0.00,50
+39,,5,Global Structure and Table Type,,,,2,0,11,0.00,50
+40,,5,Operations on Structures and Internal Tables,,,,4,0,25,0.00,50
+41,,0,,,,,0,0,0,0.00,1
+42,,5,DO and WHILE Loops,,,,4,0,14,0.00,50
+43,,5,Internal Table Loops,,,,4,0,12,0.00,50
+44,,5,Ranges and SELECT-OPTIONS,,,,3,0,13,0.00,50
+45,,5,Constructor Expressions and Boolean Functions,,,,4,0,19,0.00,50
+46,,5,Basic Error Handling,,,,2,0,6,0.00,50
+47,,5,Messages,,,,3,0,9,0.00,50
+48,,5,Runtime Errors,,,,2,0,6,0.00,50
+49,,5,Relational Data Model,,,,2,0,7,0.00,50
+50,,5,Reading from the Database,,,,4,0,12,0.00,50
+51,,5,Reading from Multiple Database Tables,,,,5,0,7,0.00,50
+52,,5,Read from the Database Using Aggregations,,,,4,0,4,0.00,50
+53,,5,Insert Data into the Database,,,,2,0,6,0.00,50
+54,,5,Update Data in the Database,,,,3,0,6,0.00,50
+55,,5,Modify Data in the Database,,,,3,0,5,0.00,50
+56,,5,Delete Data From the Database,,,,3,0,7,0.00,50
+57,,5,OpenSQL Best Practices,,,,4,0,4,0.00,50
+58,,0,,,,,0,0,0,0.00,1
+59,,15,What is ERP?,,What is ERP,,1,0,45,0.00,50
+60,,0,,,,,0,0,0,0.00,1
+61,,15,What is SBO?,,Sap Business One introduction Useful links: SAP Help Portal https://help.sap.com/viewer/product/SAP_BUSINESS_ONE_PRODUCT_LINE/Overview/en-US Global YouTube Channel https://www.youtube.com/user/businessonesap SAP Business One on SAP Learning Hubhttps://training.sap.com/businessone Public SAP.com Website http://www.sap.com/businessone,,1,0,45,0.00,50
+62,,15,Basic overview : Purchasing & Warehousing,,Purchasing / Warehousing (Item Inventory),,1,0,15,0.00,50
+63,,0,,,,,0,0,0,0.00,1
+64,,15,Basic overview: Warehousing (Item&Inventory),,,,1,0,15,0.00,-1
+65,,15,Basic overview : Sales & Production,,,,1,0,18,0.00,50
+66,,0,,,,,0,0,0,0.00,1
+67,,5,Creating Database Tables,,,transparent table, database table, data dictionary,2,0,12,0.00,50
+68,,5,Creating Database Views,,,database view, maintenance view, projection view, data dictionary,2,0,9,0.00,50
+69,,5,Customizing Tables,,,customizing table, application data, customizing data, master data, transaction data,2,0,4,0.00,50
+70,,5,Maintenance Dialog and View,,,maintenance dialog, maintenance view,2,0,9,0.00,50
+71,,5,Search Helps,,,value help, input help, search help, check table,4,0,17,0.00,50
+72,,0,,,,,0,0,0,0.00,1
+73,,15,Basic overview: Accounting & Controlling,,Buffer / Q&A,,1,0,48,0.00,50
+74,,15,Master Data - BP & Items,,,,2,0,62,0.00,50
+75,,15,Getting Started,,,,1,0,51,0.00,50
+76,,15,Purchasing Process,,,,2,0,88,0.00,50
+77,,15,Purchasing Items,,,,2,0,15,0.00,50
+78,,15,Purchase Requests and Quotations,,,,2,0,15,0.00,50
+79,,15,Solving Issues in Purchasing,,,,2,0,50,0.00,50
+80,,15,Purchasing Process,,,,2,0,60,0.00,-1
+81,,15,Solving Issues in Purchasing,,,,3,0,50,0.00,50
+82,,15,Freight and Landed Costs,,,,3,0,54,0.00,50
+83,,15,Case Studies - Procurement Process solution,,,,2,0,70,0.00,50
+84,,15,Sales Process,,,,1,0,47,0.00,50
+85,,15,Customers,,,,1,0,50,0.00,50
+86,,15,Customers and Groups,,,,2,0,47,0.00,50
+87,,15,CRM,,,,4,0,25,0.00,50
+88,,15,Case Studies - CRM solution,,,,4,0,35,0.00,50
+89,,15,Automating the Sales Process,,,,2,0,58,0.00,50
+90,,0,,,,,0,0,0,0.00,1
+91,,15,Solving Issues in Sales - Returns and Exchanges,,,,3,0,52,0.00,50
+92,,15,Solving Issues in Sales - AR Credit Memos,,,,3,0,15,0.00,50
+93,,15,Item Master Data,,Lesson Goals* Describe the contents of the item master,,1,0,19,0.00,50
+94,,15,Defining Item Groups,,,,1,0,16,0.00,50
+95,,15,Warehouse Management,,Lesson Goals* Create a warehouse* View a warehouse’s bin location structure* Describe the drop shipment process* Create a goods receipt* Create a good issue* Enter an inventory transfer document* Describe the process steps for counting inventory,,4,0,1,0.00,50
+96,,15,Pick and Pack,,Lesson Goals* Use the Pick and Pack Manager in a sales process to create pick lists and sales documents* Generate pick lists directly from documents* Describe the use of the Pick and Pack Manager in the production process* Run the Pick Pack and Production Manager to create Pick Lists and documents for inventory transfer.,,1,0,1,0.00,50
+97,,15,Serial Numbers and Batches,,Course Goals* List the business reasons for using serial numbers and batch management* Create and use a batch-managed item* Create and use an item managed by serial numbers* Define the settings for serial/batch valuation* Track costs using the serial/batch valuation method,,1,0,1,0.00,50
+98,,15,Valuation Methods,,Lesson Goals* List the valuation methods used in perpetual inventory in SAP Business One* Describe how each valuation method works* Discuss the differences between perpetual and non-perpetual inventory,,1,0,1,0.00,50
+99,,15,Pricing Concepts,,,,1,0,37,0.00,50
+100,,15,Managing Price Lists,,Lesson Goals* Describe how to create pricelists in SAP Business One* Describe the options for updating pricelists in SAP Business One,,1,0,1,0.00,50
+101,,15,Managing Discounts and Special prices,,Lesson Goals* Set up period and volume discounts for price lists* Set up discount groups to meet your pricing needs* Set up special prices for business partners,,1,0,1,0.00,50
+102,,0,,,,,0,0,0,0.00,1
+103,,15,Units of Measure,,,,2,0,25,0.00,50
+104,,15,Set up Units of Measure,,,,3,0,30,0.00,50
+105,,15,Use Weight Units of Measure,,,,3,0,33,0.00,50
+106,,15,Set up Packages,,,,4,0,30,0.00,50
+107,,15,Warehouses,,,,1,0,20,0.00,50
+108,,15,Goods Movements,,,,1,0,46,0.00,50
+109,,15,Physical Inventory,,,,2,0,28,0.00,50
+110,,15,Picking Goods in the Sales Process,,,,2,0,24,0.00,50
+111,,15,Picking Goods in the Production Process,,,,1,0,11,0.00,50
+112,,15,Pick and Pack in the Inventory Transfer Process,,,,1,0,6,0.00,50
+113,,15,Valuation Methods,,,,2,0,38,0.00,50
+114,,15,Serial Numbers and Batches,,,,2,0,37,0.00,50
+115,,15,Serial and Batch Valuation,,,,3,0,60,0.00,50
+116,,15,Create a Pricelist,,,,2,0,27,0.00,50
+117,,15,Updating Pricelists,,,,2,0,31,0.00,50
+118,,15,Period and volume discount,,,,2,0,27,0.00,50
+119,,15,Discount Groups,,,,2,0,36,0.00,50
+120,,15,Special Prices for Business Partners,,,,2,0,29,0.00,50
+121,,15,Production & MRP (part 1/2),,,,2,0,120,0.00,50
+122,,0,,,,,0,0,0,0.00,1
+123,,15,Production & MRP (part 2/2),,,,2,0,120,0.00,50
+124,,15,Accounting Basics,,,,3,0,129,0.00,50
+125,,15,Receivables,,,,3,0,80,0.00,50
+126,,15,Payables,,,,3,0,115,0.00,50
+127,,15,Fixed assets,,,,3,0,105,0.00,50
+128,,15,Budget,,,,3,0,74,0.00,50
+129,,0,,,,,0,0,0,0.00,1
+130,,0,,,,,0,0,0,0.00,1
+131,,5,Database Transactions,,,database, transaction, commit, rollback, commit work, rollback work, message, error handling,3,0,5,0.00,50
+132,,5,Introduction to Debugging,,,Debugger, debugging, ,3,0,9,0.00,50
+133,,5,Breakpoint and Watchpoints,,,Debugging, debugger, breakpoint, break, watchpoint,4,0,8,0.00,-1
+134,,5,Breakpoints and Watchpoints,,,Debugging, debugger, breakpoint, break, watchpoint,4,0,8,0.00,50
+135,,15,Banking,,,,2,0,84,0.00,50
+136,,5,Summary of A1,,,,1,0,2,0.00,50
+137,,15,Project management,,,,3,0,60,0.00,50
+138,,15,Reconciliation and Reporting,,,,3,0,51,0.00,50
+139,,5,Modularization,,,modularization, forms, subroutines, function modules, classes,5,0,12,0.00,50
+140,,5,Subroutines,,,subroutines, forms,3,0,9,0.00,50
+141,,5,Function Modules,,,modularization, function modules,4,0,10,0.00,50
+142,,5,Function modules,function module,,,4,0,10,0.00,-1
+149,,5,Exception Handling,,,,3,0,11,0.00,50
+150,,5,Application Logging,,,,2,0,8,0.00,50
+152,,16,Benefits / features of SAP Workflow,Explains the Benefits using SAP Workflow,,,1,0,1,0.00,50
+153,,16,Challenges / what cannot be done with WF,What cannot be done with SAP Workflow and what are the disadvantages,,,1,0,1,0.00,50
+154,,16,Introduction to SAP objects types,Components of SAP BO and common Business Object,,,2,0,1,0.00,50
+155,,16,What is SAP workflow and how it works,What is SAP Workflow and how it works,,,1,0,1,0.00,50
+156,,16,SAP Workflow Inbox,SAP Workflow inbox overview,,,1,0,1,0.00,50
+157,,16,Workflow development tools / Task Types and graphic,Workflow development tools / Task Types and graphic,Covers the SWDD transaction as the main development tool,,2,0,1,0.00,50
+158,,16,Provides an introduction to SAP objects types.,introduction to SAP objects types.,,,1,0,1,0.00,50
+159,,16,Standard SAP WF-s ,Standard WF-s / e.g. holiday workflow,Standard SAP Workflows provided by SAP. ,,1,0,1,0.00,50
+160,,16,approval processes,approval processes,How an approval process can be made with SAP Workflow,,1,0,1,0.00,50
+161,,16,SAP Workflow Layers,SAP Workflow Layers,,,2,0,1,0.00,50
+162,,16,Troubleshooting Workflows,Troubleshooting workflows,How to debug Tasks, how to see the WF log, how to trigger events and so on,,2,0,1,0.00,50
+163,,16,Activating/Deaktivating of Workflows,Activating/Deaktivating of SAP Workflows,Covers the Activating/Deaktivating of SAP Workflows,,1,0,1,0.00,50
+164,,16,architecture		,SAP Workflow Architecture,,,2,0,1,0.00,50
+165,,16,Linking Process, Business Logic & People 		,Linking Process, Business Logic & People 		,,,2,0,1,0.00,50
+166,,16,implementation		,implementation		,,,2,0,1,0.00,50
+167,,16,custom developments,custom developments,,,2,0,1,0.00,50
+168,,16,Worflow and Hana,Worflow and Hana,,,2,0,1,0.00,50
+169,,16, START & TERMINATION 		,START & TERMINATION 		,,,2,0,1,0.00,50
+170,,16,workflow monitoring		,workflow monitoring		,,,2,0,1,0.00,50
+171,,16,Troubleshooting	and support	,Troubleshooting	and support	,,,2,0,1,0.00,50
+172,,16,archiving work items,archiving work items,,,2,0,1,0.00,50
+173,,16,workflow configuration		,workflow configuration		,,,3,0,1,0.00,50
+174,,16,Differences in SAP Workflow within S4/Hana,Differences in SAP Workflow within S4/Hana,,,2,0,1,0.00,50
+175,,17,what is SAP dms and how it works.,what is SAP dms and how it works.,,,1,0,1,0.00,50
+176,,17,Create DMS document entries		,Create DMS document entries		,,,1,0,1,0.00,50
+177,,17,Change DMS document entries	,Change DMS document entries	,,,1,0,1,0.00,50
+178,,17,Display DMS document entries,Display DMS document entries,,,1,0,1,0.00,50
+179,,17,Search and Find document entries		,Search and Find document entries		,,,1,0,1,0.00,50
+180,,17,DMS Customizing dc10 , ,,,1,0,1,0.00,50
+181,,17,dms characteristics,dms characteristics,,,1,0,1,0.00,50
+182,,17,DMS architecture		,DMS architecture		,,,1,0,1,0.00,50
+183,,17,DMS content repository		,,,,1,0,1,0.00,50
+184,,17,DMS Troubleshooting		,DMS  Troubleshooting		,,,2,0,1,0.00,50
+185,,17,DMS storage category		,DMS storage category		,,,2,0,1,0.00,50
+186,,17,Archiving DMS document entires,Archiving DMS document entires,,,2,0,1,0.00,50
+187,,17,deletion DMS document entires,deletion DMS document entires,,,2,0,1,0.00,50
+188,,17,DMS BADI-s,DMS BADI-s,,,2,0,1,0.00,50
+189,,17,Custom fields in CV01n,Custom fields in CV01n,,,2,0,1,0.00,50
+190,,17,Content Server purpose,Content Server purpose,,,2,0,1,0.00,50
+191,,17,Handshake between CS and SAP DMS,Handshake between CS and SAP DMS,,,2,0,1,0.00,50
+192,,5,What is SAP? ,What is SAP? (en),What is SAP? (en),,1,0,8,0.00,50
+193,,5,Introduction to SAP ERP ,Introduction to SAP ERP (en),Introduction to SAP ERP (en),,1,0,10,0.00,50
+194,,5,Introduction to SAP S/4HANA ,Introduction to SAP S/4HANA,Introduction to SAP S/4HANA,,1,0,10,0.00,50
+195,NoCode,5,Overview of ABAP Workbench No Code,Overview of ABAP Workbench,Overview of ABAP Workbench,,1,0,12,0.00,-1
+196,,5,Writing our first program ,Writing our first program,Writing our first program,,1,0,10,0.00,50
+197,,5,Primitive data types ,Primitive data types,Primitive data types,,2,0,11,0.00,50
+198,,5,Arithmetic operators ,Arithmetic operators,Arithmetic operators,,2,0,5,0.00,50
+199,,5,Primitive data types,,,,2,0,11,0.00,50
+200,,5,Arithmetic Operators,,,,2,0,5,0.00,50
+201,,5,First Steps in ABAP Summary ,,,,2,0,1,0.00,50
+202,ABAP-A2-1,5,Basics of ABAP - Overview ,,,,1,0,1,0.00,50
+203,,5,Creating Domains and Data Elements ,,,,2,0,8,0.00,50
+204,,5,Basic Control Statements ,,,,2,0,19,0.00,50
+205,,5,Using Parameters to Get Input From a User ,,,,2,0,13,0.00,50
+206,,5,Advanced Input ,,,,2,0,17,0.00,50
+207,,5,Structure and Table Type ,,,,2,0,19,0.00,50
+208,,5,DO and WHILE Loops ,,,,2,0,14,0.00,50
+209,,5,Internal Table Loops ,,,,2,0,20,0.00,50
+210,,5,Ranges and SELECT-OPTIONS ,,,,2,0,12,0.00,50
+211,,5,Constructor Expressions and Boolean Functions ,,,,2,0,19,0.00,50
+212,,5,Basic Error Handling ,,,,2,0,7,0.00,50
+213,,5,Messages ,,,,2,0,11,0.00,50
+214,,5,Runtime Errors ,,,,2,0,4,0.00,50
+215,ABAP-A2-19,5,Basics of ABAP - Summary ,,,,2,0,2,0.00,50
+216,,5,Operations with Strings ,,,,2,0,10,0.00,50
+217,,5,Global Structure and Table Type ,,,,2,0,11,0.00,50
+218,,5,Operations on Structures and Internal Tables ,,,,2,0,21,0.00,50
+219,,5,Introduction to Debugging ,,,,2,0,10,0.00,50
+220,,5,Breakpoints and Watchpoints ,,,,2,0,10,0.00,50
+221,ABAP-A1-1,5,First Steps in ABAP - Overview ,,,,1,0,1,0.00,50
+222,,5,Relational Database Model,,,,2,0,6,0.00,-1
+223,,5,Reading From The Database,,,,2,0,11,0.00,-1
+224,,5,Reading from Multiple Database Tables,,,,2,0,7,0.00,-1
+225,,5,Read from the Database using Aggregations,,,,2,0,4,0.00,-1
+226,,5,Insert,,,,2,0,6,0.00,-1
+227,,5,Update,,,,2,0,7,0.00,-1
+228,,5,MODIFY,,,,2,0,7,0.00,-1
+229,,5,DELETE,,,,2,0,7,0.00,-1
+230,,5,SQL Best Practices,,,,2,0,4,0.00,-1
+231,,5,Working with the database Exercises ,,,,2,0,1,0.00,50
+232,,5,Database Transactions,,,,2,0,5,0.00,-1
+233,,5,Creating Database Tables,,,,2,0,12,0.00,-1
+234,,5,Creating Database Views,,,,2,0,9,0.00,-1
+235,,5,Customizing Tables,,,,2,0,4,0.00,-1
+236,,5,Maintenance Dialog and View,,,,2,0,9,0.00,-1
+237,,5,Search Help (F4 help),,,,2,0,18,0.00,-1
+238,,5,Exercise Data Dictionary Objects,,,,2,0,1,0.00,50
+239,,5,ClusterView,,,,2,0,7,0.00,-1
+240,,5,The Data Dictionary,,,,2,0,4,0.00,-1
+241,,5,Summary of Data Dictionary,,,,2,0,2,0.00,-1
+242,,5,Relational Data Model ,,,,2,0,6,0.00,50
+243,,5,Reading from the Database ,,,,2,0,11,0.00,50
+244,,5,Reading from Multiple Database Tables ,,,,2,0,4,0.00,50
+245,,5,Read from the Database Using Aggregation ,,,,2,0,4,0.00,50
+246,,5,Insert Data into the Database ,,,,2,0,7,0.00,50
+247,,5,Update Data in the Database ,,,,2,0,7,0.00,50
+248,,5,Modify Data in the Database ,,,,2,0,5,0.00,50
+249,,5,Delete Data from the Database ,,,,2,0,6,0.00,50
+250,,5,OpenSQL Best Practices ,,,,2,0,6,0.00,50
+251,,5,Database Transactions ,,,,2,0,5,0.00,50
+252,,5,Creating Database Tables ,,,,2,0,21,0.00,50
+253,,5,Creating Database Views ,,,,2,0,7,0.00,50
+254,,5,Customizing Tables ,,,,2,0,3,0.00,50
+255,,5,Maintenance Dialog and Maintenance View ,,,,2,0,9,0.00,50
+256,,5,Input Help (F4 help) ,,,,2,0,18,0.00,50
+257,,5,Implementation Guide (IMG) ,,,,2,0,4,0.00,50
+258,,5,Customizing Clusters ,,,,2,0,7,0.00,50
+259,,5,Working with the Database Summary ,,,,2,0,4,0.00,50
+260,,5,Working with the Database Overview ,,,,2,0,1,0.00,50
+261,SAP-A1-1-BG,27,What is SAP ,,Presentation - ENVideo lesson - BG,,2,0,10,0.00,50
+262,SAP-A1-2-BG,27,Introduction to SAP ERP,,Presentation - EN Video lesson - BG,,2,0,13,0.00,50
+263,SAP-A1-3-BG,27,Introduction to SAP S/4HANA ,,Presentation - EN Video lesson - BG,,2,0,14,0.00,50
+264,SAP-A1-4-BG,27,Enterprise Structure,,Presentation - EN Video lesson - BG,,2,0,9,0.00,50
+265,SD-A1-1-BG,29,Introduction to Sales and Distribution,Introduction to Sales and Distribution (SD),Presentation - EN Video lesson - BG,,2,0,12,0.00,50
+266,FI-A1-1,33,Introduction to SAP Financial Accounting (FI),,,,2,0,20,0.00,-1
+267,,33,FIA1 SAP Financial Accounting(FI) submodules - part 1,,,,2,0,11,0.00,-1
+268,,33,FIA1 SAP Financial Accounting(FI) submodules - part 2,,,,2,0,19,0.00,-1
+269,,34,COA1 Introduction to SAP Controlling (CO),,,,2,0,21,0.00,50
+270,,34,COA1 Submodules in SAP Controlling - part 1,,,,2,0,19,0.00,50
+271,,34,COA1 Submodules SAP Controlling - part 2,,,,2,0,22,0.00,50
+272,MM-A1-1-BG,28,Introduction to Materials Management,,,,1,0,2,0.00,50
+273,PM-A1-2-BG,31,What is  SAP Plant Maintenance,,,,2,0,3,0.00,50
+274,QM-A0-1-BG,30,Introduction to Quality and Main Purpose of Quality Control,,Presentation - EN Video lesson - BG Exercise - EN,,2,0,5,0.00,50
+275,,5,ABAP Programming Essentials Overview ,,,,2,0,1,0.00,50
+276,,5,Modularization ,,,,2,0,14,0.00,50
+277,,5,Subroutines ,,,,2,0,9,0.00,50
+278,,5,Function Modules ,,,,2,0,12,0.00,50
+279,,5,Exception Handling ,,,,2,0,11,0.00,50
+280,1,5,Application Logging ,,,,2,0,7,0.00,50
+281,1,5,RFC and BAPI ,,,,2,0,6,0.00,50
+282,1,5,Transport Management ,,,,2,0,16,0.00,50
+283,1,5,Debugging Procedural Code ,,,,2,0,7,0.00,50
+284,1,5,Call-stack Analysis in a Short Dump ,,,,2,0,6,0.00,50
+285,1,5,ABAP Programming Essentials Summary ,,,,2,0,2,0.00,50
+286,1,5,User Authorization Concept ,Authorization Class, Authorization Object, Role, Profile, Authority-check, Authorization check ,,,3,0,10,0.00,50
+287,QMA1 ,30,Use Cases in Quality Control,,Presentation - EN Video lesson - BG,,2,0,2,0.00,-1
+288,QM-A0-2-BG,30,Use Cases in Quality Control,,Presentation - EN Video lesson - BG,,2,0,2,0.00,50
+289,QM-B2-3-BG,30,Settings of Inspection Types,,,,2,0,9,0.00,50
+290,QM-B2-4-BG,30,Sampling Procedure,,,,2,0,8,0.00,50
+291,QM-B2-5-BG,30,Sampling Scheme,,,,2,0,7,0.00,50
+292,QM-B2-1-BG,30,Quality Management View,,,,2,0,5,0.00,50
+293,QM-B2-2-BG,30,Main Inspection Types,,,,2,0,3,0.00,50
+294,SD-A1-2,29,Integration of Sales and Distribution (SD),,,,2,0,10,0.00,-1
+295,SD-A1-2-BG,29,Integration of Sales and Distribution ,,,,2,0,10,0.00,50
+296,QM-B2-6-BG,30,Dynamic Modification Rule - Header Data,,Урокът е първа и неразделна част от следващия урок: Dynamic Modification Rule - Item Data,,2,0,5,0.00,50
+297,QM-B2-7-BG,30,Dynamic Modification Rule - Item Data,,Урокът е втора и неразделна част от предходния урок: Dynamic Modification Rule - Header Data,,2,0,10,0.00,50
+298,PM-A1-1-BG,31,Introduction to Plant Maintenance,,,,2,0,9,0.00,50
+299,PM-A1-3,31,Organizational Structure - Plant,,,,2,0,9,0.00,-1
+300,PM-A1-3-BG,31,Organizational Structure - Plant,,,,2,0,9,0.00,50
+301,PM-B1-1-BG,31,Work Center in PM,,,,2,0,10,0.00,50
+302,QM-B2-8-BG,30,Catalogs,,,,2,0,8,0.00,50
+303,QM-B1-9,30,Selected Sets,,,,2,0,8,0.00,-1
+304,QM-B2-9-BG,30,Selected Sets,,,,2,0,8,0.00,50
+305,PM-B1-2-BG,31,Functional Location,,,,2,0,9,0.00,50
+306,QM-B2-10-BG,30,Inspection Methods,,,,2,0,7,0.00,50
+307,PP-A1-1-BG,35,Manufacturing Types​ and Organizational Structure in SAP,,,,1,0,4,0.00,50
+308,MM-A1-2-BG,28,Materials Management - Organizational Structure,,,,1,0,2,0.00,50
+309,SD-B1-1-BG,29,Customer Role of Business Partner,,,,2,0,21,0.00,50
+310,PM-B1-3-BG,31,Equipment and Usage,,,,2,0,16,0.00,50
+311,MM-B1-2-BG,28,Business Partner and Vendor Roles Part 1,,,,3,0,32,0.00,50
+312,QM-B2-11,30,Quantitative Master Inspection Characteristics,,,,2,0,18,0.00,-1
+313,QM-B2-11-BG,30,Quantitative Master Inspection Characteristics,,,,2,0,18,0.00,50
+314,QM-B2-12-BG,30,Qualitative Master Inspection Characteristics,,,,2,0,13,0.00,50
+315,MM-B1-1-BG,28,Material Master Data,,,,2,0,14,0.00,50
+316,MM-B1-4,28,Purchasing Information Record Part 1,,,,2,0,24,0.00,-1
+317,PM-B1-4-BG,31,Equipment Bill of Materials ,,,,2,0,15,0.00,50
+318,SD-B1-2-BG,29,Material Master Data In SD,,,,2,0,10,0.00,50
+319,PM-B3-1-BG,31,Maintenance Notification ,,,,2,0,11,0.00,50
+320,PM-B3-1,31,Maintenance Notification ,,,,2,0,11,0.00,-1
+321,PM-B3-1-BG,31,Maintenance Notification,,,,2,0,11,0.00,-1
+322,MM-B1-3-BG,28,Business Partner and Vendor Roles Part 2,,,,2,0,53,0.00,50
+323,MM-B1-4-BG,28,Purchasing Info Record Part 1,,,,2,0,24,0.00,50
+324,QM-B2-13,30,Inspection Plan_Header and Material assignment,,,,2,0,8,0.00,50
+325,QM-B2-13-BG,30,Inspection Plan-Header and Material Assignment,,,,2,0,8,0.00,50
+326,QM-B2-14-BG,30,Inspection Plan-Operational Level,,,,2,0,6,0.00,50
+327,QM-B2-15,30,Inspection Plan-Characteristics Level,,,,2,0,8,0.00,-1
+328,QM-B2-15-BG,30,Inspection Plan-Characteristics Level,,,,2,0,8,0.00,50
+329,PM-B1-7-BG,31,Classification and Class,,,,2,0,16,0.00,50
+330,PP-B1-1-BG,35,Master Data in Production Planning,,,,2,0,11,0.00,50
+331,MM-B1-5-BG,28,Purchasing Info Record Part 2,,,,2,0,21,0.00,50
+332,MM-B1-7,28,Quota Arrangement,,,,2,0,19,0.00,-1
+333,MM-B1-7-BG,28,Quota Arrangement,,,,2,0,19,0.00,50
+334,SD-B2-1-BG,29,Document Types in SD ,,,,2,0,8,0.00,50
+335,QM-B2-17-BG,30,Quality Info Record in SD,,,,1,0,5,0.00,50
+336,PP-B1-2-BG,35,Bill of Materials,,,,2,0,6,0.00,50
+337,MM-B1-6-BG,28,Source Determination,,,,2,0,20,0.00,50
+338,FI-A1-1,33,Introduction to SAP Financial Accounting (FI),,,,1,0,15,0.00,50
+339,FI-A1-2-EN,33,SAP Financial Accounting Submodules - Part 1,,,,1,0,7,0.00,50
+340,FI-A1-3,33,SAP Financial Accounting Submodules - Part 2,,,,1,0,11,0.00,50
+341,QM-B2-16-BG,30,In-process Inspection with Routing and Master Recipe,,,,2,0,6,0.00,50
+342,INV-A1-0,36,Въведение,,В този урок:- ще се запознаем и ще ви научите малко за мен- ще ви разкажа как се роди идеята и - какво може да очаквате от курса.,,1,0,14,0.00,50
+343,MM-B1-8-BG,28,Material Valuation,,,,3,0,20,0.00,50
+344,MM-B1-9-BG,28,Vendor Evaluation,,,,3,0,17,0.00,50
+345,MM-B1-10-BG,28,Conditions and Price Determination,,,,3,0,19,0.00,50
+346,PP-B1-3-BG,35,Work Center,,,,2,0,7,0.00,50
+347,PP-B1-4-BG,35,Routing,,,,2,0,6,0.00,50
+348,PP-B1-5-BG,35,Production Version,,,,2,0,3,0.00,50
+349,INV-A1-1,36,Малко теория,,,,2,0,18,0.00,50
+350,INV-A1-2,36,Защо да инвестирам,,,,1,0,10,0.00,50
+351,INV-A1-3,36,Сложна лихва,,,,2,0,12,0.00,50
+352,INV-A1-4,36,Риск и награда,,,,1,0,12,0.00,50
+353,INV-A1-5,36,Риск и сън,,,,1,0,15,0.00,50
+354,INV-A1-6,36,Петя,,,,1,0,19,0.00,50
+355,INV-A1-7,36,Срещу кого играя,,,,1,0,15,0.00,50
+356,INV-A1-8,36,Акции и индекси,,,,2,0,20,0.00,50
+357,INV-A1-9,36,Стойност,,,,1,0,20,0.00,50
+358,INV-A1-10,36,Портфолио,,,,1,0,12,0.00,50
+359,INV-A1-11,36,Стратегии,,,,2,0,20,0.00,50
+360,INV-A1-12,36,Емоции,,,,1,0,19,0.00,50
+361,INV-A1-13,36,План,,,,2,0,19,0.00,50
+362,INV-A1-14,36,Примерно портфолио,,,,2,0,16,0.00,50
+363,INV-A1-15,36,Как ще постъпя,,,,1,0,18,0.00,50
+364,INV-A1-16,36,Хайде заедно,,,,2,0,17,0.00,50
+365,INV-A1-17,36,Книги и други,,,,1,0,17,0.00,50
+366,SD-B2-2-BG,29,Inquiries and Quotations,,,,2,0,7,0.00,50
+367,SD-B2-4-BG,29,Customer Contracts,,,,2,0,6,0.00,50
+368,MM-B3-1-BG,28,Overview of Purchase-to-Pay Process,,,,2,0,14,0.00,50
+369,SD-B2-3-BG,29,Scheduling Agreements,,,,2,0,6,0.00,50
+370,MM-B2-2-BG,28,Purchase Order (PO),,,,2,0,46,0.00,50
+371,INV-A1-NAV,36,Преди да започнем,Съвети за навигиране на сайта и гледане на видео уроците.,,,1,0,2,0.00,50
+372,INV-A0-PROMO,36,Какво да очакваме,,,,1,0,2,0.00,50
+373,INV-A0-PROMO3,36,Сложна лихва (откъс),,,,1,0,6,0.00,50
+374,INV-A0-PROMO12,36,Емоции (откъс),,,,1,0,9,0.00,50
+375,INV-A0-PROMO-i,36,Още за курса,,,,1,0,2,0.00,50
+376,SD-B3-2-BG,29,Sales Order Creation,,,,2,0,14,0.00,50
+377,QM-B1-3-BG,30,Goods Receipt Inspection for Purchase Order-Overview of Master Data,,,,2,0,7,0.00,50
+378,QM-B1-2-BG,30,Goods Receipt Inspection for Purchase Order-Demonstration of The Process,,,,2,0,17,0.00,50
+379,QM-B1-1-BG,30,Goods Receipt Inspection for Purchase Order-Main Use Cases,,,,2,0,3,0.00,50
+380,SD-B4-1-BG,29,Shipping Process Overview,,,,2,0,5,0.00,50
+381,MM-B2-3-BG,28,Outline Agreements - Contracts,,,,2,0,27,0.00,50
+382,PP-B2-1-BG,35,Production Order Overview,,,,2,0,7,0.00,50
+383,MM-B2-4-BG,28,Outline Agreements - Scheduling Agreements,,,,2,0,12,0.00,50
+384,SD-B4-2-BG,29,Delivery Document in SD,,,,2,0,6,0.00,50
+385,PP-B2-4-BG,35,Production Order Print,,,,1,0,3,0.00,50
+386,PP-B2-2-BG,35,Production Order Confirmation,,,,2,0,4,0.00,50
+387,PM-B3-3-BG,31,Maintenance Plan,,,,2,0,18,0.00,50
+388,SD-B4-3-BG,29,Create Outbound Delivery and Post Goods Issue,,,,2,0,11,0.00,50
+389,FI-B2-1-EN,33,Asset Accounting-Organizational Structure ,,,,2,0,20,0.00,50
+390,FI-B1-2-EN,33,Master Data In Finance,,,,2,0,6,0.00,50
+391,SD-B4-3-EN,29,Create Outbound Delivery and Post Goods Issue,,,,2,0,9,0.00,50
+392,MM-A1-1-EN,28,Introduction to Materials Management,,,,1,0,2,0.00,50
+393,MM-B1-2-EN,28,Business Partner and Vendor Roles Part 1,,,,3,0,24,0.00,50
+394,MM-B1-3-EN,28,Business Partner and Vendor Roles Part 2,,,,3,0,37,0.00,50
+395,MM-B1-6-EN,28,Source Determination,,,,3,0,19,0.00,50
+396,FI-B1-4-EN,33,General Оbjects In Finance,,,,2,0,7,0.00,50
+397,FI-B5-7-EN,33,Vendor Communication,,,,2,0,3,0.00,50
+398,FI-B5-8-EN,33,Vendor Reporting,,,,2,0,6,0.00,50
+399,SAP-A1-1-en,27,What is SAP ,,,,1,0,8,0.00,50
+400,SAP-A1-2-en,27,Introduction to SAP ERP,,,,1,0,10,0.00,50
+401,SAP-A1-3-en,27,Introduction to SAP S/4HANA ,,,,1,0,10,0.00,50
+402,MM-A1-2-EN,28,Organizational Structure in Materials Management,,,,1,0,3,0.00,50
+403,SAP-A1-4-EN,27,Enterprise Structure,,,,1,0,10,0.00,50
+404,SD-A1-1-EN,29,Introduction to Sales and Distribution ,,,,2,0,10,0.00,50
+405,PP-A1-1-EN,35,Manufacturing Types​ and Organizational Structure in SAP,,,,1,0,5,0.00,50
+406,SD-A1-2-EN,29,Integration of Sales and Distribution ,,,,1,0,9,0.00,50
+407,SD-B2-2,29,Inquiries and Quotations,,,,2,0,8,0.00,50
+408,MM-B1-4-EN,28,Purchasing Info Record Part 1,,,,2,0,19,0.00,50
+409,FI-B1-3-EN,33,Accounting Document - Structure,,,,2,0,7,0.00,50
+410,MM-B1-5-EN,28,Purchasing Info Record Part 2,,,,2,0,17,0.00,50
+411,PP-B1-3-EN,35,Work Center,,,,2,0,10,0.00,50
+412,PP-B1-5-EN,35,Production Version,,,,1,0,5,0.00,50
+413,PM-B1-1-EN,31,Work Center in PM,,,,2,0,12,0.00,50
+414,PM-B1-3-EN,31,Equipment and Usage,,,,2,0,10,0.00,50
+415,SD-B2-1-EN,29,Document Types in SD ,,,,2,0,7,0.00,50
+416,MM-B1-1-EN,28,Material Master Data,,,,2,0,15,0.00,50
+417,SD-B2-3-EN,29,Scheduling Agreements,,,,2,0,5,0.00,50
+418,SD-B1-2-EN,29,Material Master Data in SD,,,,2,0,9,0.00,50
+419,PP-B1-1-EN,35,Master Data In Production Planning,,,,2,0,12,0.00,50
+420,PM-B1-2-EN,31,Functional Location,,,,2,0,6,0.00,50
+421,PM-B1-4-EN,31,Equipment Bill of Materials ,,,,2,0,10,0.00,50
+422,SD-B1-1-EN,29,Customer Role of Business Partner,,,,2,0,18,0.00,50
+423,FI-B5-4-EN,33,Vendor Invoice Processing with PO,,,,3,0,8,0.00,50
+424,FI-B5-5-EN,33,Vendor Invoice Processing w/o PO,,,,3,0,9,0.00,50
+425,FI-B5-2-EN,33,AP Process Overview,,,,2,0,7,0.00,50
+426,FI-B5-3-EN,33,Master Data - BP (vendor),,,,2,0,8,0.00,50
+427,PP-B1-2-EN,35,Bill of Materials,,,,2,0,10,0.00,50
+428,SD-B2-4-EN,29,Customer Contracts,,,,2,0,4,0.00,50
+429,SD-B4-1-EN,29,Shipping Process Overview,,,,2,0,6,0.00,50
+430,SD-B4-2-EN,29,Delivery Document in SD,,,,2,0,10,0.00,50
+431,FI-B1-1-EN,33,FI Concepts,,,,2,0,20,0.00,50
+432,FI-B1-5-EN,33,General Ledger Transactions,,,,2,0,17,0.00,50
+433,PP-B1-4-EN,35,Routing,,,,2,0,6,0.00,50
+434,MM-B1-7-EN,28,Quota Arrangement,,,,3,0,18,0.00,50
+435,SD-B3-1-EN,29,Sales Order Overview,,,,2,0,10,0.00,50
+436,PM-B1-5-EN,31,Task List in PM,,,,2,0,13,0.00,50
+437,PM-B1-6-EN,31,Catalogs in PM,,,,2,0,9,0.00,50
+438,PP-B2-2-EN,35,Production Order Confirmation,,,,2,0,4,0.00,50
+439,SD-B3-2-EN,29,Sales Order Creation,,,,2,0,11,0.00,50
+440,FI-B1-6-EN,33,Batch Input Processing and Background Jobs,,,,3,0,12,0.00,50
+441,FI-B1-7-EN,33,General Ledger Reporting,,,,2,0,5,0.00,50
+442,MM-B1-9-EN,28,Vendor Evaluation,,,,2,0,14,0.00,50
+443,PM-B1-7-EN,31,Classification and Class,,,,2,0,7,0.00,50
+444,PP-B2-3-EN,35,Production Order Movements,,,,2,0,4,0.00,50
+445,PM-A1-1-EN,31,Introduction to Plant Maintenance,,,,1,0,7,0.00,50
+446,FI-A1-1-EN,33,Introduction to SAP Financial Accounting (FI),,,,1,0,14,0.00,-1
+447,SD-B5-1-EN,29,Billing Document in SD,,,,2,0,12,0.00,50
+448,PP-B2-1-EN,35,Production Order Overview,,,,2,0,8,0.00,50
+449,MM-B2-2-EN,28,Purchase Order (PO),,,,2,0,33,0.00,50
+450,MM-B2-4-EN,28,Outline Agreements - Scheduling Agreements,,,,2,0,10,0.00,50
+451,FI-A1-2-EN,33,SAP Financial Accounting Submodules - Part 1,,,,1,0,7,0.00,-1
+452,FI-B4-2-EN,33,AR Process Overview,,,,2,0,6,0.00,50
+453,FI-B5-6-EN,33,Vendor Payments Processing,,,,2,0,12,0.00,50
+454,PP-B2-4-EN,35,Production Order Print,,,,2,0,5,0.00,50
+455,PM-A1-2-EN,31,What is SAP Plant Maintenance,,,,1,0,3,0.00,50
+456,PM-A1-3-EN,31,Organizational Structure - Plant,,,,2,0,7,0.00,50
+457,PP-B1-2-EN,35,Bill of Materials,,,,2,0,10,0.00,-1
+458,FI-B2-2-EN,33,Asset Accounting Master Data ,,,,2,0,18,0.00,50
+459,SD-B5-2-EN,29,Special Business Scenarios,,,,2,0,22,0.00,50
+460,PP-B2-5-EN,35,Production Order Cancellation,,,,2,0,4,0.00,50
+461,PP-B2-7-EN,35,Reports In Production Planning,,,,2,0,5,0.00,50
+462,MM-B2-1-EN,28,Request for Quotation (RFQ) and Quotation,,,,3,0,25,0.00,50
+463,FI-B2-6-EN,33,Asset Reporting ,,,,2,0,6,0.00,50
+464,SD-B6-1-EN,29,Return Order,,,,2,0,10,0.00,50
+465,SD-B5-3-EN,29,Consignment Process,,,,3,0,40,0.00,50
+466,SD-B5-3-EN,29,Consignment Process,,,,3,0,40,0.00,-1
+467,PP-C1-4-EN,35,Work Center​ Initial Setting​ and​ Customizing ,,,,3,0,12,0.00,50
+468,MM-B2-3-EN,28,Outline Agreements - Contracts,,,,2,0,23,0.00,50
+469,MM-B1-8-EN,28,Material Valuation,,,,2,0,19,0.00,50
+470,MM-B2-5-EN,28,Purchase Requisitions (PR) ,,,,2,0,22,0.00,50
+471,PP-C1-1-EN,35,Creating Material Master Records,,,,3,0,12,0.00,50
+472,PP-C1-2-EN,35,Bill Of Materials Management,,,,3,0,8,0.00,50
+473,PP-C1-3-EN,35,BOM Validity and Engineering Change Management,,,,3,0,10,0.00,50
+474,MD-A0-2-EN,37,Master Data Dependencies ,,,,2,0,20,0.00,50
+475,MM-B1-10-EN,28,Conditions and Price Determination,,,,2,0,23,0.00,50
+476,MM-B3-1-EN,28,Overview of Purchase-to-Pay Process,,,,2,0,11,0.00,50
+477,MM-B3-3-EN,28,Stock and Consumable Materials,,,,2,0,16,0.00,50
+478,FI-B4-3-EN,33,Master Data - BP (customer),,,,2,0,12,0.00,50
+479,FI-B4-5-EN,33,Customer Communication,,,,1,0,3,0.00,50
+480,FI-B4-6-EN,33,Dunning,,,,2,0,7,0.00,50
+481,SD-B1-3-EN,29,Payment Terms ,,,,2,0,17,0.00,50
+482,PP-C1-5-EN,35,Routing Structure,,,,3,0,11,0.00,50
+483,PP-C1-6-EN,35,Mass Changes and Report Layout,,,,3,0,11,0.00,50
+484,MM-B3-4-EN,28,Release Procedures,,,,2,0,12,0.00,50
+485,MM-B3-5-EN ,28,Inventory Management-Material Movements ,,,,2,0,7,0.00,50
+486,SD-B6-3-EN,29,Credit and Debit Memos,,,,2,0,14,0.00,50
+487,MM-B3-6-EN,28,Physical Inventory ,,,,2,0,7,0.00,50
+488,FI-B2-3-EN,33,Asset Transactions Part 1,,,,2,0,17,0.00,50
+489,FI-B2-4-EN,33,Asset Transactions Part 2,,,,2,0,22,0.00,50
+490,FI-B4-4-EN,33,Customer Payments Processing,,,,2,0,12,0.00,50
+491,FI-B4-7-EN,33,Customer Reporting,,,,2,0,6,0.00,50
+492,SD-B6-2-EN,29,Sales Document Cancellation,,,,2,0,12,0.00,50
+493,SD-B8-1-EN,29,SD Relеvant Reports,,,,2,0,25,0.00,50
+494,MM-B3-9-EN,28,Forecast-Based Planning ,,,,2,0,20,0.00,50
+495,MM-B3-10-EN,28,Special stocks ,,,,2,0,11,0.00,50
+496,Prog,5,Analysis of authorization errors,,,,2,0,7,0.00,50
+497,Prog,5,Analysis of messages,,,,2,0,7,0.00,50
+498,Prog,5,Introduction to initial analysis,,,,2,0,7,0.00,50
+499,SD-B7-1-EN,29,Conditions Technique in Pricing ,,,,2,0,25,0.00,50
+500,MM-B3-7-EN,28,Material Requirements Planning Part 1,,,,2,0,16,0.00,50
+501,FI-B2-5-EN,33,Asset Under Construction,,,,2,0,10,0.00,50
+502,SD-B9-1-EN,29,Credit Limits,,,,2,0,33,0.00,50
+503,MM-B3-8-EN,28,Material Requirements Planning Part 2,,,,2,0,29,0.00,50
+504,SD-C1-1-EN,29,Customizing Overview,,,,3,0,8,0.00,50
+505,SD-C1-2-EN,29,Define Sales Document Types,,,,3,0,14,0.00,50
+506,PP-C2-1-EN,35,Production Order,,,,3,0,25,0.00,50
+507,MM-B3-13-EN,28,Invoice Verification,,,,2,0,15,0.00,50
+508,MM-B3-12-EN,28,Consumption-Based Planning ,,,,2,0,12,0.00,50
+509,MM-C1-1-EN,28,Customizing Overview (SPRO),,,,3,0,9,0.00,50
+510,MM-C1-2-EN,28,Account Assignment,,,,3,0,12,0.00,50
+511,SD-C2-1-EN,29,Define and Assign Organizational Units ​,,,,3,0,23,0.00,50
+512,MM-B3-11-EN,28,Batch Management,,,,2,0,17,0.00,50
+513,FI-B6-1-EN,33,Banking,,,,2,0,8,0.00,50
+514,MM-C1-4-EN,28,Item Categories,,,,3,0,12,0.00,50
+515,MM-B3-14-EN,28,Vendor Confirmation,,,,2,0,12,0.00,50
+516,MM-B3-15-EN,28,Service Entry Sheet,,,,2,0,13,0.00,50
+517,SD-C3-1-EN,29,Pricing Configuration,,,,3,0,20,0.00,50
+518,SD-C3-2-EN,29,Pricing Procedure Determination,,,,3,0,15,0.00,50
+519,FI-B6-2-EN,33,Cash Management,,,,2,0,9,0.00,50
+520,MM-C1-3-EN,28,Document Types,,,,3,0,8,0.00,50
+521,MM-C1-5-EN,28,Screen Layouts,,,,3,0,6,0.00,50
+522,MM-C1-6-EN,28,Valuation Classes of Material,,,,3,0,6,0.00,50
+523,SD-C4-1-EN,29,Copy Controls Sales Document Types,,,,3,0,22,0.00,50
+524,SD-C4-2-EN,29,Copy Controls in Shipment,,,,3,0,6,0.00,50
+525,SD-C4-3-EN,29,Copy Controls in Billing,,,,3,0,8,0.00,50
+526,SD-C5-1-EN,29,Define Output Types,,,,3,0,7,0.00,50
+527,SD-C5-2-EN,29,Print Forms,,,,3,0,24,0.00,50
+528,FI-B7-1-EN,33,Credit Management,,,,2,0,7,0.00,50
+529,FI-B7-2-EN,33,Collections and Dispute Management,,,,2,0,6,0.00,50
+530,MM-C1-8-EN,28,Account Determination (OBYC),,,,3,0,15,0.00,50
+531,FI-B8-1-EN,33,Accrual Engine,,,,2,0,4,0.00,50
+532,FI-B8-2-EN,33,Doubtful Receivables,,,,2,0,4,0.00,50
+533,FI-B8-3-EN,33,Foreign Currency Valuation,,,,2,0,4,0.00,50
+534,PP-C1-1-EN,35,Prerequisites for creating MM Records,,,,3,0,15,0.00,50
+535,MM-C1-7-EN,28,Material Types and Classification,,,,3,0,10,0.00,50
+536,MM-C1-9-EN,28,Inventory Management in MM Storage Locations,,,,3,0,13,0.00,50
+537,FI-B8-4-EN,33,Managing Material Price Changes and Inventory Values,,,,2,0,10,0.00,50
+538,FI-B8-5-EN,33,Monitoring of Goods and Invoicing Receipts,,,,2,0,6,0.00,50
+539,MM-C1-10-EN,28,Output Determination-Print Forms,,,,3,0,16,0.00,50
+540,FI-B8-6-EN,33,Month-end closing  in SAP,,,,2,0,10,0.00,50
+541,FI-B8-7-EN,33,Reporting,,,,2,0,3,0.00,50
+542,FI-B8-8-EN,33,VAT Reporting,,,,2,0,6,0.00,50
+543,FI-B8-9-EN,28,INTRASTAT,,,,2,0,5,0.00,-1
+544,FI-B8-10-EN,33,EC Sales List,,,,2,0,5,0.00,50
+545,FI-B8-9-EN,33,INTRASTAT,,,,2,0,5,0.00,50
+546,FI-C1-1-EN,33,General SAP Settings in FI,,,,4,0,23,0.00,50
+547,FI-C1-2-EN,33,Definitions and Assignments in FI,,,,4,0,14,0.00,50
+548,FI-C2-1-EN,33,Basic configuration for document,,,,4,0,20,0.00,50
+549,FI-C2-2-EN,33,Global Parameters for Company Code,,,,4,0,27,0.00,50
+550,FI-C2-3-EN,33,Define Ledgers in FI,,,,4,0,14,0.00,50
+551,FI-C3-1-EN,33,Customizing of Chart of Accounts ,,,,4,0,16,0.00,50
+552,FI-C2-4-EN,33,Parallel Accounting Setup,,,,4,0,15,0.00,50
+553,FI-C3-2-EN,33,G/L Accounts Master Data,,,,4,0,32,0.00,50
+554,FI-C3-3-EN,33,Business Transaction in G/L ,,,,4,0,10,0.00,50
+555,FI-C4-1-EN,33,Vendor Master Record,,,,4,0,28,0.00,50
+556,FI-C4-2-EN,33,Accounts Payable General Settings ,,,,4,0,23,0.00,50
+557,FI-C5-1-EN,33,Customer Master Record,,,,4,0,25,0.00,50
+558,FI-C5-2-EN,33,AR General Settings,,,,4,0,8,0.00,50
+559,FI-C5-3-EN,33,Dunning Process,,,,4,0,19,0.00,50
+560,FI-C5-4-EN,33,Dunning Testing,,,,4,0,30,0.00,50
+561,FI-C6-1-EN,33,Bank Master Data,,,,4,0,28,0.00,50
+562,FI-C6-2-EN,33,Outgoing Payments Customizing,,,,4,0,25,0.00,50
+563,FI-C6-3-EN,33,Outgoing Payments to Vendor - Testing,,,,4,0,15,0.00,50
+564,FI-C6-4-EN,33,Electronic Bank Statement Customizing,,,,4,0,22,0.00,50
+565,FI-C7-1-EN,33,Asset Master Data,,,,4,0,24,0.00,50
+566,FI-C7-2-EN,33,General Fixed Asset Customizing,,,,4,0,26,0.00,50
+567,FI-C7-3-EN,33,Fixed Asset Transactions Setup ,,,,4,0,15,0.00,50
+568,FI-C8-1-EN,33,Tax on Sales and Purchases Configuration,,,,4,0,29,0.00,50
+569,FI-C8-2-EN,33,Withholding Tax Configuration,,,,4,0,17,0.00,50
+570,CO-C1-1-EN,34,Introduction to Controlling,,,,4,0,16,0.00,50
+571,CO-C1-2-EN,34,Basic Controlling Configuration,,,,4,0,17,0.00,50
+572,CO-C1-3-EN,34,Controlling Integration with FI ,,,,4,0,14,0.00,50
+573,CO-C2-1-EN,34,Cost Element Accounting,,,,4,0,18,0.00,50
+574,CO-C3-1-EN,34,Cost Center Accounting,,,,4,0,20,0.00,50
+575,CO-C3-2-EN,34,Activity Types,,,,4,0,21,0.00,50
+576,CO-C3-3-EN,34,Statistical Key Figures,,,,4,0,8,0.00,50
+577,CO-C3-4-EN,34,Document Posting with Cost Center and Reporting,,,,4,0,22,0.00,50
+578,CO-C4-1-EN,34,Introduction to Internal Orders,,,,4,0,23,0.00,50
+579,CO-C4-3-EN,34,Transactions with Internal Orders,,,,4,0,48,0.00,50
+580,CO-C4-2-EN,34,Internal Order Master Data Configuration,,,,4,0,24,0.00,50
+581,SAP-A2-1-EN,27,SAP GUI Installation,,,,1,0,4,0.00,50
+582,SAP-A2-2-EN,27,SAP GUI Logon and Navigation,,,,1,0,10,0.00,50
+583,CO-C5-1-EN,34,Introduction to Profit Center Accounting,,,,5,0,18,0.00,50
+584,CO-C5-2-EN,34,Profit Center Accounting Master Data,,,,5,0,30,0.00,50
+585,CO-C5-3-EN,34,Transactions with Profit Centers,,,,5,0,30,0.00,50
+586,CO-C6-1-EN,34,Introduction to Product Cost Controlling,,,,4,0,23,0.00,50
+587,CO-C6-2-EN,34,Product Costing Basic Configuration,,,,4,0,37,0.00,-1
+588,CO-C6-2-EN,34,Product Costing Basic Configuration,,,,4,0,32,0.00,50
+589,CO-C6-3-EN,34,Material Ledger Activation,,,,4,0,32,0.00,50
+590,CO-C7-1-EN,34,Predictive Accounting Overview,,,,4,0,17,0.00,50
+591,CO-C7-2-EN,34,Predictive Accounting Customizing,,,,4,0,13,0.00,50
+592,CO-C7-3-EN,34,Predictive Accounting Process,,,,4,0,24,0.00,50
+593,CO-C8-1-EN,34,Profitability Analysis Overview,,,,4,0,24,0.00,50
+594,CO-C8-3-EN,34,Profitability Analysis Reports,,,,4,0,16,0.00,50
+595,CO-C8-2-EN,34,Profitability Analysis Configuration,,,,4,0,37,0.00,50
+596,1234567890123456789123,35,123тест,,,,1,0,10,0.00,-1
+597,SD-A1-3-EN,29,Order to Cash Process Overview,,,,3,0,19,0.00,50
+598,FI-B8-11-EN,33,Introduction to Taxation,,,,3,0,8,0.00,50
+599,SD-A1-4-EN,29,Organizational Structure in SAP SD,,,,1,0,9,0.00,50
+600,SD-B3-4-EN,29,Sales Document Structure,,,,2,0,19,0.00,50
+601,SD-B2-5-EN,29,Periodic Service Contracts,,,,3,0,12,0.00,50
+602,PP-C3-1-EN,35,Material Requirements Planning (MRP)  ,,,,5,0,1,0.00,50

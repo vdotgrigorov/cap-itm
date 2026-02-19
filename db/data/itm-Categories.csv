@@ -1,0 +1,27 @@
+ID,locale,code2,parentId,name,textShort,sequence,status_code
+5,en,,0,SAP Programming,<p>Programming</p>,2,50
+6,en,,0,SAP S/4HANA,SAP S/4HANA,,50
+14,en,,0,SAP ERP,SAP ERP,,50
+15,en,,0,Business,Business,,50
+16,en,,0,SAP Workflow,,,50
+17,en,,0,SAP DMS,,,50
+18,en,,0,SAP B1,,,50
+19,en,,0,SAP MM,SAP Material Management,,-1
+20,en,,0,SAP SD,SAP Sales and Distribution,,-1
+21,en,,0,SAP FI/CO,SAP Finance and SAP Controlling,,-1
+22,en,,0,SAP FI/CO,SAP Finance and SAP Controlling,,-1
+23,en,,0,SAP QM,SAP Quality Management,,-1
+24,en,,0,SAP WM,SAP Warehouse Management,,-1
+25,en,,0,SAP PM,SAP Plant Maintenance,,-1
+26,en,,0,SAP PP,SAP Production Planning,,-1
+27,en,,0,Introduction to SAP,<p>A brief introduction to SAP SE and how its Enterprise Resource Planning solution SAP S/4HANA empowers industries and businesses.</p>,1,50
+28,en,,0,SAP Materials Management (MM),<p>SAP MM (Materials Management) is a component that helps the business in organizing material management, inventory management, and warehouse management in the supply chain process.</p>,3,50
+29,en,,0,SAP Sales and Distribution (SD),<p>Sales and Distribution (SD) is a core functional module in the SAP System. This SAP component allows organizations to store and manage customer- and product-related data.</p>,4,50
+30,en,,0,SAP Quality Management (QM) ,<p>SAP QM Module consists of functions that help the business in implementing the most important elements within the quality management process.</p>,5,5
+31,en,,0,SAP Plant Maintenance (PM),<p>SAP PM (Plant Maintenance) is an important functional component in the SAP System.</p>,6,5
+32,en,,0,SAP Warehouse Management (WM),<p>SAP WM efficiently handles warehouse operations, from goods arrival to departure. It provides real-time inventory control and reduces costs.</p>,7,5
+33,en,,0,SAP Financial Accounting (FI) ,<p>SAP FI Module is designed to maintain the company data related to accounting and to manage diverse accounting tasks such as ledgers, balance sheets, and profit and loss statements etc.</p>,8,50
+34,en,,0,SAP Controlling (CO),<p>SAP CO is designed to manage costs, analyze profitability, and provide essential insights for effective decision-making.</p>,9,50
+35,en,,0,SAP Production Planning (PP) ,<p>SAP Production Planning (SAP PP) module is developed specifically to support the manufacturing activities and processes.</p>,10,50
+36,en,,0,Investing,<p>The journey of building Your financial literacy.</p>,12,50
+37,en,,0,SAP Master Data (MD),<p>SAP MD ensures high-quality master data within enterprises, supporting streamlined transactions, reliable analytics, and robust AI processes in SAP S/4HANA ERP.</p>,11,50

@@ -1,0 +1,7 @@
+code,name,descr,criticality
+-1, Deleted, Deleted, 1
+1, New, New, 1
+5, Draft,Draft,1
+50, Active,Active,3
+90, Completed, Complete,4
+100, Archived, Archive,2
